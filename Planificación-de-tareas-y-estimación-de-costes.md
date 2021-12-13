@@ -1,0 +1,5 @@
+![](https://github.com/Jorge-Prieto-Medina1/Proyecto_Predicci-n_incenddios_UME/blob/master/Imagenes_wiki/imagen10.PNG)
+![](https://github.com/Jorge-Prieto-Medina1/Proyecto_Predicci-n_incenddios_UME/blob/master/Imagenes_wiki/imagen11.PNG)
+![](https://github.com/Jorge-Prieto-Medina1/Proyecto_Predicci-n_incenddios_UME/blob/master/Imagenes_wiki/imagen12.PNG)
+![](https://github.com/Jorge-Prieto-Medina1/Proyecto_Predicci-n_incenddios_UME/blob/master/Imagenes_wiki/imagen13.PNG)
+![](https://github.com/Jorge-Prieto-Medina1/Proyecto_Predicci-n_incenddios_UME/blob/master/Imagenes_wiki/imagen14.PNG)
