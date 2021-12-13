@@ -1,0 +1,2 @@
+![](https://github.com/Jorge-Prieto-Medina1/Proyecto_Predicci-n_incenddios_UME/blob/master/Imagenes_wiki/imagen20.PNG)
+![](https://github.com/Jorge-Prieto-Medina1/Proyecto_Predicci-n_incenddios_UME/blob/master/Imagenes_wiki/imagen21.PNG)
